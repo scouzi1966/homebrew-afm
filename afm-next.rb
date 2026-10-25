@@ -1,9 +1,9 @@
 class AfmNext < Formula
   desc "OpenAI-compatible local LLM API development build"
   homepage "https://github.com/scouzi1966/maclocal-api"
-  url "https://github.com/scouzi1966/maclocal-api/releases/download/nightly-20261005-138ca5d/afm-next-arm64.tar.gz"
-  version "0.9.20-next.20261005.138ca5d"
-  sha256 "b0cdc9f6cd0655ce4d1c8f89a6c360ccf559e122ae886f512f2c8cdc5325f850"
+  url "https://github.com/scouzi1966/maclocal-api/releases/download/nightly-20261025-54a1548/afm-next-arm64.tar.gz"
+  version "0.9.20-next.20261025.54a1548"
+  sha256 "5c728cc222a519a59f2604f1a291e65e2d1a3d6b0c818bc0264f0143e2b956a8"
   license "MIT"
   version_scheme 1
 
