@@ -1,9 +1,9 @@
 class Afm < Formula
   desc "Apple Foundation Models + MLX local models — OpenAI-compatible API, WebUI, all Swift"
   homepage "https://github.com/scouzi1966/maclocal-api"
-  url "https://github.com/scouzi1966/maclocal-api/releases/download/v0.9.19/afm-v0.9.19-arm64.tar.gz"
-  version "0.9.19"
-  sha256 "822c2b8d7e01f983c296c51e6661f6887b66071383455deda74beed7b8a73a2c"
+  url "https://github.com/scouzi1966/maclocal-api/releases/download/v0.9.20/afm-v0.9.20-arm64.tar.gz"
+  version "0.9.20"
+  sha256 "24b1ee0c4e9ab407f9fb2c5628255c934dcd2fcd2f416c5a536fe01eb506a808"
   license "MIT"
 
   depends_on arch: :arm64
@@ -37,7 +37,7 @@ class Afm < Formula
         afm -w -g                               # WebUI + API gateway (discovers Ollama, LM Studio, etc.)
         afm -s "Hello, AI!"                     # Single prompt mode
 
-      MLX Local Models (v0.9.19+):
+      MLX Local Models (v0.9.20+):
         afm mlx -m mlx-community/Qwen2.5-0.5B-Instruct-4bit -s "Hello"
         afm mlx -m mlx-community/gemma-3-4b-it-8bit -w
         afm mlx -w                              # Interactive model picker
