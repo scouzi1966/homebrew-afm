@@ -13,8 +13,8 @@ brew tap scouzi1966/afm
 # Install AFM (CLI server)
 brew install afm
 
-# Install the explicitly qualified staging candidate
-brew install afm-staging
+# For staging, use a separate installation in place of stable AFM
+# brew install afm-staging
 
 # Install Vesta (macOS app)
 brew install --cask vesta-mac
@@ -28,17 +28,28 @@ from the rolling `afm-next` nightly channel and conflicts with both `afm` and
 
 ## AFM - Apple Foundation Models API
 
-### Latest: v0.5.6 - Security Enhancement: Localhost-Only Binding
+### [Stable AFM v0.9.22](https://github.com/scouzi1966/maclocal-api/releases/tag/v0.9.22)
 
-- **Localhost-Only Binding**: Server now binds exclusively to localhost (127.0.0.1) for enhanced security
-- **Network Isolation**: Prevents external network access to the AFM server
-- **Zero Configuration**: No additional setup required - security enabled by default
+For an existing stable installation, run
+
+```bash
+brew update
+brew upgrade scouzi1966/afm/afm
+afm --version
+```
+
+To run the previous version alongside the current one, use
+
+```bash
+brew install --skip-link scouzi1966/afm/afm@0.9.21
+"$(brew --prefix scouzi1966/afm/afm@0.9.21)/bin/afm" --version
+```
 
 ### Requirements
 
-- **macOS 26+** with Apple Intelligence enabled
-- **Apple Silicon Mac** (M1/M2/M3/M4 series)
-- Apple Intelligence enabled in System Settings → Apple Intelligence & Siri
+- Apple Silicon and macOS 26 or later.
+- For Apple Foundation Models, enable Apple Intelligence in System Settings → Apple Intelligence & Siri.
+- For MLX, allow space for the model weights. AFM can download them on first use.
 
 ### Usage
 
@@ -62,7 +73,7 @@ git log --oneline | head -5 | afm -i "summarize"
 - OpenAI API Compatible - Works with existing OpenAI client libraries
 - Apple Foundation Models - Uses Apple's on-device language models
 - Privacy-First - All processing happens locally on your device
-- Fast & Lightweight - No network calls, no API keys required
+- MLX inference with locally cached model weights
 - CLI Composability - Accepts piped input from other commands
 
 ---

@@ -1,9 +1,9 @@
 class Afm < Formula
   desc "Apple Foundation Models + MLX local models — OpenAI-compatible API, WebUI, all Swift"
   homepage "https://github.com/scouzi1966/maclocal-api"
-  url "https://github.com/scouzi1966/maclocal-api/releases/download/v0.9.21/afm-v0.9.21-arm64.tar.gz"
-  version "0.9.21"
-  sha256 "0e895528f04eb0d36ef5c819997863a4a95ebc325be9ab11c53c18cafc5a69f3"
+  url "https://github.com/scouzi1966/maclocal-api/releases/download/v0.9.22/afm-v0.9.22-arm64.tar.gz"
+  version "0.9.22"
+  sha256 "938da174eb1ebebeb46d68ba0d227ef322a0b834330a9ffa493370788a3bae05"
   license "MIT"
 
   depends_on arch: :arm64
