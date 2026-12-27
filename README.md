@@ -28,7 +28,9 @@ from the rolling `afm-next` nightly channel and conflicts with both `afm` and
 
 ## AFM - Apple Foundation Models API
 
-### [Stable AFM v0.9.22](https://github.com/scouzi1966/maclocal-api/releases/tag/v0.9.22)
+### [Stable AFM v0.9.23](https://github.com/scouzi1966/maclocal-api/releases/tag/v0.9.23)
+
+AFM 0.9.23 adds [per-model MLX profiles](https://github.com/scouzi1966/maclocal-api/blob/v0.9.23/docs/inference-profiles.md). Run `afm mlx --profile-list` to inspect the presets.
 
 For an existing stable installation, run
 
@@ -41,8 +43,8 @@ afm --version
 To run the previous version alongside the current one, use
 
 ```bash
-brew install --skip-link scouzi1966/afm/afm@0.9.21
-"$(brew --prefix scouzi1966/afm/afm@0.9.21)/bin/afm" --version
+brew install --skip-link scouzi1966/afm/afm@0.9.22
+"$(brew --prefix scouzi1966/afm/afm@0.9.22)/bin/afm" --version
 ```
 
 ### Requirements
